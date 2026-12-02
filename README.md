@@ -41,3 +41,5 @@
 Тестовые аккаунты (создаются скриптом `seed.sql`):
 `admin@example.com` / `admin123` — администратор,
 `user@example.com` / `user123` — пользователь.
+## Макет фигмы 
+[Figma](https://www.figma.com/design/779kQEx8amTyEmSkMqzBqL/%D0%9C%D0%B0%D0%BA%D0%B5%D1%82?node-id=0-1&t=CK4WajWXIFm3R70W-1)
